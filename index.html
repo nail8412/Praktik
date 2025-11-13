@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пиццерия - Меню</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px 0;
+            border-bottom: 1px solid #ccc;
+        }
+        
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .website-link {
+            margin-top: 15px;
+        }
+        
+        .website-link a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            border: 1px solid #333;
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+        
+        .menu-container {
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+        
+        .menu-column {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        h2 {
+            font-size: 1.8em;
+            margin: 0 0 20px 0;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            padding: 15px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        
+        .item-image {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 5px;
+            margin-right: 15px;
+            border: 1px solid #ddd;
+        }
+        
+        .item-info {
+            flex: 1;
+        }
+        
+        .item-name {
+            font-size: 1.2em;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .item-description {
+            font-size: 0.9em;
+            margin-bottom: 5px;
+            color: #666;
+        }
+        
+        .ingredients {
+            font-style: italic;
+            font-size: 0.85em;
+            color: #888;
+        }
+        
+        .item-price {
+            font-size: 1.3em;
+            font-weight: bold;
+            white-space: nowrap;
+            margin-left: 15px;
+        }
+        
+        @media (max-width: 768px) {
+            .menu-container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ПИЦЦЕРИЯ</h1>
+        <p>Свежая пицца по традиционным рецептам</p>
+        <div class="website-link">
+            <a href="/menu">Полное меню на нашем сайте</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="menu-container">
+            <div class="menu-column">
+                <h2>ПИЦЦА</h2>
+                
+                <div class="menu-item">
+                    <img src="images/margarita.jpg" alt="Пицца Маргарита" class="item-image" onerror="this.style.display='none'">
+                    <div class="item-info">
+                        <div class="item-name">Маргарита</div>
+                        <div class="item-description">Классическая итальянская пицца</div>
+                        <div class="ingredients">томатный соус, моцарелла, базилик</div>
+                    </div>
+                    <div class="item-price">450 ₽</div>
+                </div>
+                
+                <div class="menu-item">
+                    <img src="images/pepperoni.jpg" alt="Пицца Пепперони" class="item-image" onerror="this.style.display='none'">
+                    <div class="item-info">
+                        <div class="item-name">Пепперони</div>
+                        <div class="item-description">Острая и ароматная</div>
+                        <div class="ingredients">томатный соус, моцарелла, пепперони</div>
+                    </div>
+                    <div class="item-price">520 ₽</div>
+                </div>
+                
+                <div class="menu-item">
+                    <img src="images/4cheese.jpg" alt="Пицца Четыре сыра" class="item-image" onerror="this.style.display='none'">
+                    <div class="item-info">
+                        <div class="item-name">Четыре сыра</div>
+                        <div class="item-description">Для настоящих ценителей сыра</div>
+                        <div class="ingredients">моцарелла, горгонзола, пармезан, рикотта</div>
+                    </div>
+                    <div class="item-price">580 ₽</div>
+                </div>
+            </div>
+
+            <div class="menu-column">
+                <h2>ПИЦЦА</h2>
+                
+                <div class="menu-item">
+                    <img src="images/hawaiian.jpg" alt="Пицца Гавайская" class="item-image" onerror="this.style.display='none'">
+                    <div class="item-info">
+                        <div class="item-name">Гавайская</div>
+                        <div class="item-description">Сладкое и соленое сочетание</div>
+                        <div class="ingredients">томатный соус, моцарелла, ветчина, ананасы</div>
+                    </div>
+                    <div class="item-price">540 ₽</div>
+                </div>
+                
+                <div class="menu-item">
+                    <img src="images/meat.jpg" alt="Пицца Мясная" class="item-image" onerror="this.style.display='none'">
+                    <div class="item-info">
+                        <div class="item-name">Мясная</div>
+                        <div class="item-description">Для любителей мяса</div>
+                        <div class="ingredients">томатный соус, моцарелла, ветчина, пепперони, бекон</div>
+                    </div>
+                    <div class="item-price">620 ₽</div>
+                </div>
+                
+                <div class="menu-item">
+                    <img src="images/vegetarian.jpg" alt="Пицца Вегетарианская" class="item-image" onerror="this.style.display='none'">
+                    <div class="item-info">
+                        <div class="item-name">Вегетарианская</div>
+                        <div class="item-description">Легкая и полезная</div>
+                        <div class="ingredients">томатный соус, моцарелла, перец, грибы, оливки, лук</div>
+                    </div>
+                    <div class="item-price">500 ₽</div>
+                </div>
+            </div>
+
+            <div class="menu-column">
+                <h2>НАПИТКИ</h2>
+                
+                <div class="menu-item">
+                    <img src="images/cola.jpg" alt="Кола" class="item-image" onerror="this.style.display='none'">
+                    <div class="item-info">
+                        <div class="item-name">Кола</div>
+                        <div class="item-description">0.5 л</div>
+                    </div>
+                    <div class="item-price">120 ₽</div>
+                </div>
+                
+                <div class="menu-item">
+                    <img src="images/juice.jpg" alt="Сок" class="item-image" onerror="this.style.display='none'">
+                    <div class="item-info">
+                        <div class="item-name">Сок</div>
+                        <div class="item-description">Яблочный, апельсиновый, томатный</div>
+                    </div>
+                    <div class="item-price">100 ₽</div>
+                </div>
+                
+                <div class="menu-item">
+                    <img src="images/water.jpg" alt="Вода" class="item-image" onerror="this.style.display='none'">
+                    <div class="item-info">
+                        <div class="item-name">Вода</div>
+                        <div class="item-description">Газированная/негазированная 0.5 л</div>
+                    </div>
+                    <div class="item-price">80 ₽</div>
+                </div>
+                
+                <div class="menu-item">
+                    <img src="images/beer.jpg" alt="Пиво" class="item-image" onerror="this.style.display='none'">
+                    <div class="item-info">
+                        <div class="item-name">Пиво</div>
+                        <div class="item-description">Светлое/темное 0.5 л</div>
+                    </div>
+                    <div class="item-price">180 ₽</div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
